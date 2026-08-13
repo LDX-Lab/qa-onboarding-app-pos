@@ -34,3 +34,9 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# netlify
+.netlify
+
+# Material exclusivo de instructores (no se commitea en el arranque del ejercicio)
+/instructor-only/

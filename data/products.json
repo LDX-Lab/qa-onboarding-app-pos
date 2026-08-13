@@ -1,0 +1,122 @@
+[
+  {
+    "id": "p-001",
+    "name": "Café molido premium 500g",
+    "category": "abarrotes",
+    "price": 6500,
+    "stock": 12,
+    "glyph": "☕",
+    "color": "#8b5e3c",
+    "description": "Tueste medio, origen Tarrazú."
+  },
+  {
+    "id": "p-002",
+    "name": "Azúcar refinada 2kg",
+    "category": "abarrotes",
+    "price": 2300,
+    "stock": 25,
+    "glyph": "🍬",
+    "color": "#d9c7a7",
+    "description": "Bolsa sellada de 2 kilogramos."
+  },
+  {
+    "id": "p-003",
+    "name": "Arroz 80% grano entero 1kg",
+    "category": "abarrotes",
+    "price": 1450,
+    "stock": 3,
+    "glyph": "🍚",
+    "color": "#cbb994",
+    "description": "Empaque de 1 kilogramo."
+  },
+  {
+    "id": "p-004",
+    "name": "Audífonos inalámbricos BT5",
+    "category": "electronica",
+    "price": 24900,
+    "stock": 6,
+    "glyph": "🎧",
+    "color": "#3b82f6",
+    "description": "Bluetooth 5.0, estuche de carga."
+  },
+  {
+    "id": "p-005",
+    "name": "Teclado mecánico compacto",
+    "category": "electronica",
+    "price": 38900,
+    "stock": 2,
+    "glyph": "⌨️",
+    "color": "#475569",
+    "description": "Layout 65%, switches lineales."
+  },
+  {
+    "id": "p-006",
+    "name": "Cable USB-C 2m",
+    "category": "electronica",
+    "price": -1200,
+    "stock": 40,
+    "glyph": "🔌",
+    "color": "#0ea5e9",
+    "description": "Carga rápida hasta 60W."
+  },
+  {
+    "id": "p-007",
+    "name": "Camiseta algodón unisex",
+    "category": "ropa",
+    "price": 8900,
+    "stock": 18,
+    "glyph": "👕",
+    "color": "#22c55e",
+    "description": "Algodón 100%, tallas S a XL."
+  },
+  {
+    "id": "p-008",
+    "name": "Gorra ajustable",
+    "category": "ropa",
+    "price": 6200,
+    "stock": 0,
+    "glyph": "🧢",
+    "color": "#ef4444",
+    "description": "Cierre trasero ajustable."
+  },
+  {
+    "id": "p-009",
+    "name": "Termo de acero 750ml",
+    "category": "hogar",
+    "price": 15600,
+    "stock": 9,
+    "glyph": "🍶",
+    "color": "#64748b",
+    "description": "Doble pared, 12 horas de temperatura."
+  },
+  {
+    "id": "p-010",
+    "name": "Set de tazas cerámica x4",
+    "category": "hogar",
+    "price": 11800,
+    "stock": 5,
+    "glyph": "🫖",
+    "color": "#a855f7",
+    "description": "Cuatro tazas de 300ml."
+  },
+  {
+    "id": "p-011",
+    "name": "Cuaderno cosido 200 hojas",
+    "category": "oficina",
+    "price": 3400,
+    "stock": 30,
+    "glyph": "📓",
+    "color": "#f59e0b",
+    "description": "Rayado, tapa dura."
+  },
+  {
+    "id": "p-012",
+    "name": "Bolígrafos gel x10",
+    "category": "oficina",
+    "price": 4100,
+    "stock": 1,
+    "glyph": "🖊️",
+    "color": "#14b8a6",
+    "description": "Trazo 0.7mm, tinta negra."
+  }
+]

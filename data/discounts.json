@@ -1,0 +1,42 @@
+[
+  {
+    "code": "SAVE10",
+    "label": "10% de descuento general",
+    "kind": "percent",
+    "value": 10,
+    "status": "vigente",
+    "expiresAt": "2030-12-31"
+  },
+  {
+    "code": "WELCOME5",
+    "label": "5% primera compra",
+    "kind": "percent",
+    "value": 5,
+    "status": "vigente",
+    "expiresAt": "2030-12-31"
+  },
+  {
+    "code": "FIJO3000",
+    "label": "₡3.000 fijos de rebaja",
+    "kind": "amount",
+    "value": 3000,
+    "status": "vigente",
+    "expiresAt": "2030-12-31"
+  },
+  {
+    "code": "VERANO20",
+    "label": "20% promoción de verano",
+    "kind": "percent",
+    "value": 20,
+    "status": "vencido",
+    "expiresAt": "2024-09-30"
+  },
+  {
+    "code": "BLACKFRIDAY15",
+    "label": "15% Black Friday",
+    "kind": "percent",
+    "value": 15,
+    "status": "vencido",
+    "validUntil": "2024-11-30"
+  }
+]

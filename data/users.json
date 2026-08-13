@@ -1,0 +1,17 @@
+[
+  {
+    "email": "cajero1@posdemo.local",
+    "name": "Ana Cajera",
+    "role": "cajero"
+  },
+  {
+    "email": "cajero2@posdemo.local",
+    "name": "Luis Cajero",
+    "role": "cajero"
+  },
+  {
+    "email": "admin@posdemo.local",
+    "name": "Marta Supervisora",
+    "role": "admin"
+  }
+]

@@ -1,0 +1,8 @@
+[
+  { "slug": "todas", "label": "Todas" },
+  { "slug": "abarrotes", "label": "Abarrotes" },
+  { "slug": "electronica", "label": "Electrónica" },
+  { "slug": "ropa", "label": "Ropa" },
+  { "slug": "hogar", "label": "Hogar" },
+  { "slug": "oficina", "label": "Oficina" }
+]
